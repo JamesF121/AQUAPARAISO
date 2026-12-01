@@ -1,4 +1,4 @@
-const NUMERO = "5491100000000";
+const NUMERO = "3022329863"
 
 
 document.querySelectorAll("[data-wa]").forEach(function (a) {
